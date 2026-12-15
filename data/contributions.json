@@ -1,6 +1,6 @@
 {
  "handle": "dominberbel98",
- "fetched_at": "2026-12-13T21:43:30+00:00",
+ "fetched_at": "2026-12-15T01:53:42+00:00",
  "days": [
   {
    "date": "2025-12-14",
@@ -1460,17 +1460,25 @@
   },
   {
    "date": "2026-12-13",
-   "count": 1
+   "count": 2
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
+  },
+  {
+   "date": "2026-12-15",
+   "count": 0
   }
  ],
- "total": 684,
+ "total": 685,
  "active_days": 217,
  "longest_streak": 107,
- "current_streak": 12,
+ "current_streak": 0,
  "best_day": {
   "date": "2026-08-17",
   "count": 47
  },
  "first_date": "2025-12-14",
- "last_date": "2026-12-13"
+ "last_date": "2026-12-15"
 }
